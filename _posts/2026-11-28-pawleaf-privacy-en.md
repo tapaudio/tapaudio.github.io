@@ -17,7 +17,11 @@ PawLeaf is designed to be useful without an account. We collect only the data ne
 
 When you choose to scan or import a plant photo, that photo is used to identify the plant and produce a pet-safety verdict. Before identification, PawLeaf normalizes the image on your device: it reduces the image size, bakes orientation into the pixels, and re-encodes the image so embedded EXIF, GPS, and camera metadata are removed.
 
-If online plant identification is enabled, the normalized photo may be transmitted to the plant-identification service used by the app so it can return candidate matches. Photos are not used for advertising or tracking.
+If online plant identification is enabled, the normalized photo is transmitted through PawLeaf's self-hosted secure proxy to the plant-identification service so it can return candidate matches. The proxy forwards the image for the identification request and does not save the photo. Photos are not used for advertising or tracking.
+
+### Device authentication and abuse prevention
+
+To use the shared identification proxy, PawLeaf registers the app installation with our self-hosted hub and stores the resulting credential in the device Keychain. The hub uses a pseudonymous device identifier, and may use network information such as IP address transiently, to authenticate requests, enforce rate limits, and prevent abuse. We do not use this identifier for advertising or cross-app tracking.
 
 ### Saved plants
 
@@ -37,7 +41,7 @@ PawLeaf may collect crash and performance diagnostics through Apple's MetricKit 
 
 ### Data sharing
 
-We do not sell personal information. We do not share photos or diagnostic data with third parties except as needed to provide the identification service or as required by law.
+We do not sell personal information. We do not share photos or diagnostic data with third parties except as needed to provide the identification service or as required by law. Plant identification is performed using the PlantNet service through our proxy; the PlantNet API key is held only on the server, not in the app.
 
 ### Contact
 
