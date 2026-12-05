@@ -23,6 +23,10 @@ The only feature that uploads audio is cloud stem separation, and only when you 
 
 All other features — looping, tempo and pitch control, fingering diagrams, count-in and metronome, tuner, chord dictionary, and score export — run entirely on your device.
 
+### Device authentication and abuse prevention
+
+To use the shared stem separation service, Chordwise registers the app installation with our self-hosted hub and stores the resulting credential in the device Keychain. The hub uses a pseudonymous device identifier, and may use network information such as IP address transiently, to authenticate requests, enforce rate limits, and prevent abuse. We do not use this identifier for advertising or cross-app tracking.
+
 ### Diagnostic logs
 
 You can optionally share diagnostic logs to help us fix problems. These logs contain only technical information such as audio format, duration, and analysis engine traces. They never contain the audio itself. Logs are sent only when you choose to share them.
