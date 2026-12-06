@@ -2,20 +2,20 @@
 typora-root-url: ../
 typora-copy-images-to: ../image
 layout: private
-title: Chordwise Privacy Policy
+title: ChordAhead Privacy Policy
 date: 2026-12-05 00:00
-permalink: /privacy/chordwise/en/
+permalink: /privacy/chordahead/en/
 ---
 
-## Chordwise Privacy Policy
+## ChordAhead Privacy Policy
 
 Effective date: December 5, 2026
 
-Chordwise is a loop-first music practice coach. It is designed to work without an account: your songs, loops, and analysis results stay on your device. This policy explains what data leaves your device, what stays on it, and why.
+ChordAhead is a loop-first music practice coach. It is designed to work without an account: your songs, loops, and analysis results stay on your device. This policy explains what data leaves your device, what stays on it, and why.
 
 ### On-device audio analysis
 
-Chordwise analyzes chords, beats, and key entirely on your device. Audio you import is processed locally and is never uploaded to a server for analysis.
+ChordAhead analyzes chords, beats, and key entirely on your device. Audio you import is processed locally and is never uploaded to a server for analysis.
 
 ### Cloud stem separation
 
@@ -25,7 +25,7 @@ All other features — looping, tempo and pitch control, fingering diagrams, cou
 
 ### Device authentication and abuse prevention
 
-To use the shared stem separation service, Chordwise registers the app installation with our self-hosted hub and stores the resulting credential in the device Keychain. The hub uses a pseudonymous device identifier, and may use network information such as IP address transiently, to authenticate requests, enforce rate limits, and prevent abuse. We do not use this identifier for advertising or cross-app tracking.
+To use the shared stem separation service, ChordAhead registers the app installation with our self-hosted hub and stores the resulting credential in the device Keychain. The hub uses a pseudonymous device identifier, and may use network information such as IP address transiently, to authenticate requests, enforce rate limits, and prevent abuse. We do not use this identifier for advertising or cross-app tracking.
 
 ### Diagnostic logs
 
@@ -37,7 +37,7 @@ Purchases (subscriptions and the lifetime option) are processed by Apple through
 
 ### No ads, no tracking, no accounts
 
-Chordwise has no account system, no advertising, and no third-party analytics or tracking. We do not collect information for advertising purposes, and we do not sell any data.
+ChordAhead has no account system, no advertising, and no third-party analytics or tracking. We do not collect information for advertising purposes, and we do not sell any data.
 
 ### Data sharing
 
@@ -45,7 +45,7 @@ We do not sell personal information. Data leaves your device only in the cases d
 
 ### Children
 
-Chordwise is not directed at children under 13, and we do not knowingly collect personal information from children. The app has no account system and does not require personal information to use.
+ChordAhead is not directed at children under 13, and we do not knowingly collect personal information from children. The app has no account system and does not require personal information to use.
 
 ### Changes to this policy
 
