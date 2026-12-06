@@ -2,61 +2,34 @@
 typora-root-url: ../
 typora-copy-images-to: ../image
 layout: private
-title: Water Eject
+title: DryShore Privacy Policy
 date: 2026-01-01 15:12
 permalink: /privacy/watereject/en/
 ---
 
-## Water Eject Privacy Policy
+## DryShore Privacy Policy
 
+Last updated: December 6, 2026
 
-This application respects and protects the privacy of all users who use the service. In order to provide you with more accurate and personalized services, this application will use and disclose your personal information in accordance with the provisions of this privacy policy. However, this application will treat this information with a high degree of diligence and prudence. Except as otherwise provided in this privacy policy, this application will not disclose or provide this information to third parties without your prior permission. This application will update this privacy policy from time to time. When you agree to this application service agreement, you are deemed to have agreed to the entire contents of this privacy policy. This privacy policy is an integral part of the application service agreement.
+DryShore is designed to work without an account. Its core features run on your device, and the current App Store privacy declaration for the app is “Data Not Collected.” This page explains how DryShore uses device permissions.
 
-On-device processing
-Water Eject is designed to work entirely on your device. The decibel meter and microphone check read the microphone input level in real time and do not record, store, or transmit any audio. The optional measurement-photo feature processes the picture on your device; saving it to your photo library only happens when you explicitly choose to.
+### Microphone and on-device audio tools
+The speaker-cleaning programs and tone tools play sound and do not upload audio. The dB meter and Mic Check read only the microphone input level in real time. DryShore does not record, store, or transmit microphone audio.
 
-Permissions
-(a) Microphone — used solely to measure ambient noise level and to run the microphone check. No audio is recorded or uploaded.
+### Camera and measurement photos
+Camera access is used only when you choose to take a measurement photo with sound-level information. The photo is composed on your device. Photo library access is add-only and is used only when you tap Save; DryShore does not scan your photo library and does not upload photos.
 
-(b) Camera — used solely if you choose to take a measurement photo with the dB overlay.
+### Personal content and accounts
+DryShore has no account system. It does not collect or upload personal content, recordings, photos, or measurement results. Information created by these features remains on your device.
 
-(c) Photo library (add only) — used solely to save a measurement photo when you tap Save.
+### Purchases
+Optional purchases are processed by Apple through the App Store. DryShore does not see or store your payment information.
 
-Scope of application
-(a) When you use this application network service or visit this application platform webpage, this application automatically receives and records information on your browser and computer, including but not limited to your IP address, browser type, Data such as language used, date and time of access, hardware and software feature information, and web page records you need;
+### Advertising, analytics, and tracking
+DryShore has no advertising. It does not use third-party analytics or tracking to collect user data, and it does not sell personal information.
 
-You understand and agree that the following information does not apply to this privacy policy:
+### Changes to this policy
+If this policy changes, the updated version will be posted on this page and the date above will be updated.
 
-(a) The relevant information data collected by this application that you publish in this application, including but not limited to participation activities, transaction information and evaluation details;
-
-(b) Violation of the law or violation of this application rule and the measures this application has taken against you.
-
-Use of information
-(a) This application will not provide, sell, rent, share or trade your personal information to any unrelated third party, unless you have obtained your permission in advance, or the third party and this application (including this application affiliated company) alone or jointly To provide you with services, and after the end of the service, it will be prohibited from accessing all these materials that it has been able to access before.
-
-(b) This application also does not allow any third party to collect, edit, sell, or distribute your personal information for free. If any user of this application platform is engaged in the above activities, once found, this application has the right to immediately terminate the service agreement with the user.
-
-Information Disclosure
-Under the following circumstances, this application will disclose all or part of your personal information in accordance with your personal wishes or legal regulations:
-
-(a) Disclosure to third parties with your prior consent;
-
-(b) To provide the products and services you request, you must share your personal information with third parties;
-
-(c) Disclosure to third parties or administrative and judicial institutions in accordance with the relevant provisions of the law or the requirements of administrative or judicial institutions;
-
-(d) If you violate the relevant Chinese laws, regulations or this application service agreement or related rules, you need to disclose to a third party;
-
-(e) If you are a qualified IP complainant and have filed a complaint, you should disclose it to the respondent at the request of the respondent so that both parties can handle possible rights disputes;
-
-(f) Other disclosures that this application deems appropriate in accordance with laws, regulations or website policies.
-
-Information storage and exchange
-The information and materials collected by this application about you will be stored on the servers of this application and/or its affiliated companies. These information and materials may be transmitted to your country, region or outside the country where this application collects information and data and in the Be accessed, stored and displayed outside the country.
-
-Changes to this privacy policy
-(a) If we decide to change our privacy policy, we will post these changes in this policy, this website, and where we deem appropriate so that you can understand how we collect and use your personal information and who can access it, and Under what circumstances we will disclose this information.
-
-(b) reserves the right to modify this policy at any time, so please check it frequently. If major changes are made to this policy, the company will notify you via the website notification.
-
-Please protect your personal information properly and provide it to others only when necessary.
+### Contact
+Privacy and support contact: tapaudio@qq.com
