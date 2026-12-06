@@ -2,18 +2,18 @@
 typora-root-url: ../
 typora-copy-images-to: ../image
 layout: private
-title: Chordwise 支持
+title: ChordAhead 支持
 date: 2026-12-05 00:00
-permalink: /app/chordwise/zh/
+permalink: /app/chordahead/zh/
 ---
 
-## Chordwise 支持
+## ChordAhead 支持
 
-Chordwise 是一款以循环练习为核心的音乐练习教练：导入歌曲，由端侧 AI 分析和弦、节拍与调性——然后把难的那一小段变成可以真正练起来的循环。
+ChordAhead 是一款以循环练习为核心的音乐练习教练：导入歌曲，由端侧 AI 分析和弦、节拍与调性——然后把难的那一小段变成可以真正练起来的循环。
 
 ### 关于
 
-你练的不是整首歌，而是反复磕不过的那几个小节。Chordwise 就围绕这件事打造：圈出小节范围、循环播放、不变调慢放，再随着熟练一点点提速。
+你练的不是整首歌，而是反复磕不过的那几个小节。ChordAhead 就围绕这件事打造：圈出小节范围、循环播放、不变调慢放，再随着熟练一点点提速。
 
 核心功能：
 
@@ -27,7 +27,7 @@ Chordwise 是一款以循环练习为核心的音乐练习教练：导入歌曲�
 
 ### 购买
 
-Chordwise 提供订阅方案与终生版一次性购买，均由 Apple 通过 App Store 处理。
+ChordAhead 提供订阅方案与终生版一次性购买，均由 Apple 通过 App Store 处理。
 
 1. 购买确认后，费用将通过您的 Apple ID 账户支付。
 2. 订阅到期后将自动续费。如需取消，请在当前周期结束前至少 24 小时取消。
@@ -35,7 +35,7 @@ Chordwise 提供订阅方案与终生版一次性购买，均由 Apple 通过 Ap
 
 ### 链接
 
-- 隐私政策：[https://tapaudio.github.io/privacy/chordwise/zh/](https://tapaudio.github.io/privacy/chordwise/zh/)
+- 隐私政策：[https://tapaudio.github.io/privacy/chordahead/zh/](https://tapaudio.github.io/privacy/chordahead/zh/)
 - Apple 标准最终用户许可协议 (EULA)：[https://www.apple.com/legal/internet-services/itunes/dev/stdeula/](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 
 ### 联系我们

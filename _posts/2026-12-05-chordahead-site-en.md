@@ -2,18 +2,18 @@
 typora-root-url: ../
 typora-copy-images-to: ../image
 layout: private
-title: Chordwise Support
+title: ChordAhead Support
 date: 2026-12-05 00:00
-permalink: /app/chordwise/en/
+permalink: /app/chordahead/en/
 ---
 
-## Chordwise Support
+## ChordAhead Support
 
-Chordwise is a loop-first music practice coach: import a song, let on-device AI analyze its chords, beats, and key — then turn the hard part into a loop you can actually practice.
+ChordAhead is a loop-first music practice coach: import a song, let on-device AI analyze its chords, beats, and key — then turn the hard part into a loop you can actually practice.
 
 ### About
 
-You don't practice a whole song — you practice the few bars that trouble you, over and over. Chordwise is built around that idea. Pick a bar range, loop it, slow it down without changing pitch, and speed it back up as you improve.
+You don't practice a whole song — you practice the few bars that trouble you, over and over. ChordAhead is built around that idea. Pick a bar range, loop it, slow it down without changing pitch, and speed it back up as you improve.
 
 Key features:
 
@@ -27,7 +27,7 @@ Key features:
 
 ### Purchases
 
-Chordwise offers subscription plans and a one-time lifetime purchase, processed by Apple through the App Store.
+ChordAhead offers subscription plans and a one-time lifetime purchase, processed by Apple through the App Store.
 
 1. Payment is charged to your Apple ID account when the purchase is confirmed.
 2. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.
@@ -35,7 +35,7 @@ Chordwise offers subscription plans and a one-time lifetime purchase, processed 
 
 ### Links
 
-- Privacy Policy: [https://tapaudio.github.io/privacy/chordwise/en/](https://tapaudio.github.io/privacy/chordwise/en/)
+- Privacy Policy: [https://tapaudio.github.io/privacy/chordahead/en/](https://tapaudio.github.io/privacy/chordahead/en/)
 - Apple Standard EULA: [https://www.apple.com/legal/internet-services/itunes/dev/stdeula/](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 
 ### Contact
